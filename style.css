@@ -1,0 +1,63 @@
+html, body {
+  margin: 0;
+  overflow: hidden;
+  background: #222;
+  font-family: Arial;
+}
+
+#menu {
+  position: fixed;
+  inset: 0;
+  background: #111;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+#menu input {
+  padding: 10px;
+  margin: 10px;
+  width: 200px;
+}
+
+#menu button {
+  padding: 12px 20px;
+  font-size: 18px;
+}
+
+canvas {
+  display: block;
+}
+
+#mobileControls {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  width: 100%;
+  pointer-events: none;
+}
+
+#joystick {
+  width: 120px;
+  height: 120px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 50%;
+  margin-left: 20px;
+  pointer-events: auto;
+}
+
+#fireBtn {
+  position: absolute;
+  right: 30px;
+  bottom: 20px;
+  font-size: 22px;
+  padding: 20px;
+  pointer-events: auto;
+}
+
+@media (max-width: 768px) {
+  #mobileControls { display: block; }
+}
